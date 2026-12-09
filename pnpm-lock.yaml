@@ -7,14 +7,15 @@ settings:
 overrides:
   sharp: ^0.35.5
   ws: ^8.23.0
+  undici: ^7.24.0
 
 importers:
 
   .:
     dependencies:
       hono:
-        specifier: ~4.9.12
-        version: 4.9.12
+        specifier: ~4.10.2
+        version: 4.10.8
     devDependencies:
       typescript:
         specifier: ^5.5.2
@@ -443,8 +444,8 @@ packages:
     engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
     os: [darwin]
 
-  hono@4.9.12:
-    resolution: {integrity: sha512-SrTC0YxqPwnN7yKa8gg/giLyQ2pILCKoideIHbYbFQlWZjYt68D2A4Ae1hehO/aDQ6RmTcpqOV/O2yBtMzx/VQ==}
+  hono@4.10.8:
+    resolution: {integrity: sha512-DDT0A0r6wzhe8zCGoYOmMeuGu3dyTAE40HHjwUsWFTEy5WxK1x2WDSsBPlEXgPbRIFY6miDualuUDbasPogIww==}
     engines: {node: '>=16.9.0'}
 
   kleur@4.1.5:
@@ -488,8 +489,8 @@ packages:
     engines: {node: '>=14.17'}
     hasBin: true
 
-  undici@7.18.2:
-    resolution: {integrity: sha512-y+8YjDFzWdQlSE9N5nzKMT3g4a5UBX1HKowfdXh0uvAnTaqqwqB92Jt4UXBAeKekDs5IaDKyJFR4X1gYVCgXcw==}
+  undici@7.30.5:
+    resolution: {integrity: sha512-i3Q7zyqV+qOwVSWUtILr0mXTQt0oUevFobbyCKiQ2MZKgYufbel4+RtdTcfvFt89g0kIaLkTzuYsNZNrUNnwHA==}
     engines: {node: '>=20.18.1'}
 
   unenv@2.0.0-rc.24:
@@ -814,7 +815,7 @@ snapshots:
   fsevents@2.3.3:
     optional: true
 
-  hono@4.9.12: {}
+  hono@4.10.8: {}
 
   kleur@4.1.5: {}
 
@@ -822,7 +823,7 @@ snapshots:
     dependencies:
       '@cspotcode/source-map-support': 0.8.1
       sharp: 0.35.5
-      undici: 7.18.2
+      undici: 7.30.5
       workerd: 1.20260116.0
       ws: 8.23.0
       youch: 4.1.0-beta.10
@@ -877,7 +878,7 @@ snapshots:
 
   typescript@5.8.2: {}
 
-  undici@7.18.2: {}
+  undici@7.30.5: {}
 
   unenv@2.0.0-rc.24:
     dependencies:

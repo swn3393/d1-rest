@@ -13,16 +13,18 @@
 		"wrangler": "~4.59.3"
 	},
 	"dependencies": {
-		"hono": "~4.9.12"
+		"hono": "~4.10.2"
 	},
 	"pnpm": {
 		"overrides": {
 			"sharp": "^0.35.5",
-			"ws": "^8.23.0"
+			"ws": "^8.23.0",
+			"undici": "^7.24.0"
 		}
 	},
 	"overrides": {
 		"sharp": "^0.35.5",
-		"ws": "^8.23.0"
+		"ws": "^8.23.0",
+		"undici": "^7.24.0"
 	}
 }
